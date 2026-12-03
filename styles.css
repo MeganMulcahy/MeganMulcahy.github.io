@@ -93,7 +93,7 @@ img{display:block;max-width:100%;height:auto}
 .toys .stamp{position:absolute;right:-4%;top:-2%;width:38%}
 .stamp{width:min(100%,260px);aspect-ratio:1;animation:spin 28s linear infinite;filter:drop-shadow(0 14px 18px rgba(12,36,25,.18))}
 .stamp circle{fill:var(--paper);stroke:var(--deep);stroke-width:2}
-.stamp text{font:700 15px var(--sans);letter-spacing:.14em;fill:var(--deep)}
+.stamp text{font:700 21px var(--sans);letter-spacing:.34px;fill:var(--deep)}
 .stamp .mid{font:700 44px var(--display);letter-spacing:-.02em;fill:var(--title)}
 @keyframes spin{to{transform:rotate(360deg)}}
 
